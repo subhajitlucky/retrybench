@@ -1,0 +1,17 @@
+{
+  "name": "retrybench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A durable local job queue with retries, leases, and idempotent receipts",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "worker": "node worker.mjs",
+    "demo": "node demo.mjs",
+    "test": "node --test"
+  }
+}
+
